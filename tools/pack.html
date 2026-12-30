@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mã hoá study guide</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main style="max-width:640px;margin:0 auto;padding:1rem">
+<form class="card" id="f">
+  <h1>🔒 Mã hoá study guide / Encrypt study guides</h1>
+  <p>Trang này chạy hoàn toàn trên máy bạn, không gửi gì đi. Chọn PDF, đặt mật khẩu, rồi đưa các file <b>.enc</b> tải về vào thư mục <b>data</b>.</p>
+  <p class="muted">Mật khẩu nên dài (4 từ ngẫu nhiên trở lên) vì file .enc sẽ nằm công khai trên GitHub. Quên mật khẩu thì chỉ cần mã hoá lại từ PDF.</p>
+  <p><label>AAA<br><input type="file" data-id="aaa" accept=".pdf"></label></p>
+  <p><label>EG<br><input type="file" data-id="eg" accept=".pdf"></label></p>
+  <p><label>FR<br><input type="file" data-id="fr" accept=".pdf"></label></p>
+  <p><label>SMA<br><input type="file" data-id="sma" accept=".pdf"></label></p>
+  <p><label>Mật khẩu (ít nhất 14 ký tự)<br><input type="password" id="p1" minlength="14" required autocomplete="new-password"></label></p>
+  <p><label>Nhập lại<br><input type="password" id="p2" required autocomplete="new-password"></label></p>
+  <button class="pri">Mã hoá và tải về</button>
+  <p id="log"></p>
+  <div id="links" class="row"></div>
+</form>
+</main>
+<script>
+const log = m => document.getElementById('log').textContent = m;
+document.getElementById('f').onsubmit = async e => {
+  e.preventDefault();
+  const pass = document.getElementById('p1').value;
+  if (pass !== document.getElementById('p2').value) return log('Hai mật khẩu không khớp.');
+  const picked = [...document.querySelectorAll('input[type=file]')].filter(i => i.files[0]);
+  if (!picked.length) return log('Bạn chưa chọn file PDF nào.');
+  document.getElementById('links').replaceChildren();
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey']);
+  for (const input of picked) {
+    const id = input.dataset.id;
+    log('Đang mã hoá ' + id.toUpperCase() + '…');
+    const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 600000, hash: 'SHA-256' },
+      base, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
+    const data = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, await input.files[0].arrayBuffer());
+    const a = document.createElement('a');
+    a.className = 'btn';
+    a.href = URL.createObjectURL(new Blob([new TextEncoder().encode('CPA1'), salt, iv, data]));
+    a.download = id + '.enc';
+    a.textContent = '⬇ ' + id + '.enc';
+    document.getElementById('links').append(a);
+  }
+  log('Xong. Bấm từng nút để tải file, rồi chép vào thư mục data.');
+};
+</script>
+</body>
+</html>

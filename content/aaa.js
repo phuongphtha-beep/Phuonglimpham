@@ -1,0 +1,74 @@
+// Self-written study notes (not copied from the study guide). Check against your guide.
+// q: [question EN, question VI, options EN (first = correct), options VI, explanation EN, explanation VI]
+CONTENT.aaa = [
+{ o: ['What assurance is, who the parties are, the difference between reasonable and limited assurance, and the standards and ethics that frame every engagement.', 'Dịch vụ đảm bảo là gì, gồm những bên nào, khác biệt giữa đảm bảo hợp lý và đảm bảo có giới hạn, cùng chuẩn mực và đạo đức chi phối mọi hợp đồng.'],
+  c: [
+    ['Reasonable assurance', 'Đảm bảo hợp lý', 'A high but not absolute level of assurance; the conclusion is expressed positively.', 'Mức đảm bảo cao nhưng không tuyệt đối; kết luận được trình bày dạng khẳng định.'],
+    ['Limited assurance', 'Đảm bảo có giới hạn', 'A lower level of assurance, as in a review; the conclusion is expressed negatively.', 'Mức đảm bảo thấp hơn, như soát xét; kết luận dạng phủ định.'],
+    ['Three-party relationship', 'Quan hệ ba bên', 'The practitioner, the responsible party and the intended users.', 'Người hành nghề, bên chịu trách nhiệm và người sử dụng dự kiến.'],
+    ['Criteria', 'Tiêu chí', 'The benchmarks used to evaluate the subject matter, for example accounting standards.', 'Chuẩn để đánh giá đối tượng được đảm bảo, ví dụ chuẩn mực kế toán.'],
+    ['Professional scepticism', 'Hoài nghi nghề nghiệp', 'A questioning mind, alert to possible misstatement, with critical assessment of evidence.', 'Thái độ luôn đặt câu hỏi, cảnh giác với sai sót và đánh giá bằng chứng một cách phản biện.'],
+    ['Expectation gap', 'Khoảng cách kỳ vọng', 'The difference between what users expect from auditors and what auditing actually delivers.', 'Chênh lệch giữa điều người dùng kỳ vọng ở kiểm toán viên và điều kiểm toán thực sự mang lại.']
+  ],
+  q: [
+    ['Which conclusion is typical of a limited assurance engagement?', 'Kết luận nào điển hình cho hợp đồng đảm bảo có giới hạn?', ['Nothing has come to our attention that causes us to believe the report is materially misstated', 'The financial report gives a true and fair view', 'We guarantee the financial report is free of error'], ['Không có vấn đề gì khiến chúng tôi tin rằng báo cáo bị sai sót trọng yếu', 'Báo cáo tài chính phản ánh trung thực và hợp lý', 'Chúng tôi cam đoan báo cáo không có sai sót'], 'Limited assurance uses a negatively expressed conclusion.', 'Đảm bảo có giới hạn dùng kết luận dạng phủ định.'],
+    ['Which is NOT an element of an assurance engagement?', 'Yếu tố nào KHÔNG thuộc hợp đồng đảm bảo?', ['A guarantee of future performance', 'Suitable criteria', 'Sufficient appropriate evidence'], ['Sự bảo đảm về kết quả trong tương lai', 'Tiêu chí phù hợp', 'Bằng chứng đầy đủ và thích hợp'], 'The elements are a three-party relationship, subject matter, criteria, evidence and a written report.', 'Các yếu tố gồm quan hệ ba bên, đối tượng, tiêu chí, bằng chứng và báo cáo bằng văn bản.'],
+    ['An auditor owns shares in an audit client. Which threat is most direct?', 'Kiểm toán viên sở hữu cổ phiếu của khách hàng kiểm toán. Nguy cơ trực tiếp nhất là gì?', ['Self-interest', 'Advocacy', 'Intimidation'], ['Tư lợi', 'Bào chữa', 'Bị đe doạ'], 'A financial interest creates a self-interest threat to independence.', 'Lợi ích tài chính tạo nguy cơ tư lợi đối với tính độc lập.']
+  ] },
+{ o: ['Accepting the engagement, understanding the entity and its controls, setting materiality, assessing the risk of material misstatement and designing responses.', 'Chấp nhận hợp đồng, hiểu đơn vị và kiểm soát nội bộ, xác định mức trọng yếu, đánh giá rủi ro sai sót trọng yếu và thiết kế biện pháp xử lý.'],
+  c: [
+    ['Materiality', 'Mức trọng yếu', 'A misstatement is material if it could reasonably be expected to influence users’ economic decisions.', 'Sai sót là trọng yếu nếu có thể ảnh hưởng đến quyết định kinh tế của người sử dụng.'],
+    ['Performance materiality', 'Mức trọng yếu thực hiện', 'An amount set below overall materiality to reduce the chance that undetected errors add up to more than it.', 'Mức thấp hơn mức trọng yếu tổng thể để giảm khả năng tổng sai sót chưa phát hiện vượt mức đó.'],
+    ['Inherent risk', 'Rủi ro tiềm tàng', 'Susceptibility of an assertion to misstatement before considering any controls.', 'Khả năng một cơ sở dẫn liệu bị sai sót khi chưa xét đến kiểm soát.'],
+    ['Control risk', 'Rủi ro kiểm soát', 'The risk that internal control will not prevent, or detect and correct, a material misstatement.', 'Rủi ro kiểm soát nội bộ không ngăn chặn hoặc phát hiện, sửa chữa được sai sót trọng yếu.'],
+    ['Detection risk', 'Rủi ro phát hiện', 'The risk that the auditor’s procedures fail to detect a material misstatement.', 'Rủi ro thủ tục kiểm toán không phát hiện được sai sót trọng yếu.'],
+    ['Significant risk', 'Rủi ro đáng kể', 'An identified risk near the upper end of the inherent risk spectrum that needs special audit attention.', 'Rủi ro nằm gần đầu cao của phổ rủi ro tiềm tàng, cần lưu ý kiểm toán đặc biệt.']
+  ],
+  q: [
+    ['If inherent and control risk are assessed as high, the auditor should:', 'Nếu rủi ro tiềm tàng và kiểm soát được đánh giá cao, kiểm toán viên nên:', ['Accept a lower detection risk and do more substantive work', 'Accept a higher detection risk', 'Increase materiality'], ['Chấp nhận rủi ro phát hiện thấp hơn và làm nhiều thử nghiệm cơ bản hơn', 'Chấp nhận rủi ro phát hiện cao hơn', 'Tăng mức trọng yếu'], 'Audit risk = inherent × control × detection, so detection risk must fall.', 'Rủi ro kiểm toán = tiềm tàng × kiểm soát × phát hiện nên rủi ro phát hiện phải giảm.'],
+    ['Which component of internal control sets the “tone at the top”?', 'Thành phần nào của kiểm soát nội bộ tạo nên “tinh thần từ cấp cao”?', ['Control environment', 'Monitoring', 'Information system'], ['Môi trường kiểm soát', 'Giám sát', 'Hệ thống thông tin'], 'The control environment covers governance, attitudes and ethical values.', 'Môi trường kiểm soát gồm quản trị, thái độ và giá trị đạo đức.'],
+    ['Terms of an audit engagement are normally recorded in:', 'Điều khoản hợp đồng kiểm toán thường được ghi trong:', ['An engagement letter', 'A management representation letter', 'The audit report'], ['Thư hẹn kiểm toán', 'Thư giải trình của Ban Giám đốc', 'Báo cáo kiểm toán'], 'The engagement letter sets out objectives, scope and responsibilities.', 'Thư hẹn nêu mục tiêu, phạm vi và trách nhiệm.']
+  ] },
+{ o: ['Gathering sufficient appropriate evidence through tests of controls and substantive procedures, including sampling, group audits, experts and documentation.', 'Thu thập bằng chứng đầy đủ, thích hợp qua thử nghiệm kiểm soát và thử nghiệm cơ bản, gồm chọn mẫu, kiểm toán tập đoàn, chuyên gia và hồ sơ kiểm toán.'],
+  c: [
+    ['Sufficiency', 'Tính đầy đủ', 'The quantity of audit evidence.', 'Số lượng bằng chứng kiểm toán.'],
+    ['Appropriateness', 'Tính thích hợp', 'The quality of evidence: its relevance and reliability.', 'Chất lượng bằng chứng: sự phù hợp và độ tin cậy.'],
+    ['Test of controls', 'Thử nghiệm kiểm soát', 'A procedure testing whether a control operated effectively.', 'Thủ tục kiểm tra kiểm soát có vận hành hữu hiệu không.'],
+    ['Substantive procedure', 'Thử nghiệm cơ bản', 'A procedure designed to detect material misstatement: tests of details and analytical procedures.', 'Thủ tục nhằm phát hiện sai sót trọng yếu: kiểm tra chi tiết và thủ tục phân tích.'],
+    ['External confirmation', 'Xác nhận từ bên ngoài', 'Evidence obtained as a direct written response from a third party.', 'Bằng chứng là phản hồi bằng văn bản gửi trực tiếp từ bên thứ ba.'],
+    ['Audit sampling', 'Chọn mẫu kiểm toán', 'Testing less than 100% of a population so that every item has a chance of selection.', 'Kiểm tra dưới 100% tổng thể, sao cho mọi phần tử đều có cơ hội được chọn.']
+  ],
+  q: [
+    ['Which evidence is usually most reliable?', 'Bằng chứng nào thường đáng tin cậy nhất?', ['A bank confirmation received directly by the auditor', 'A verbal explanation from the finance manager', 'A spreadsheet prepared by the client'], ['Thư xác nhận ngân hàng gửi thẳng cho kiểm toán viên', 'Giải thích miệng của trưởng phòng tài chính', 'Bảng tính do khách hàng lập'], 'Independent, external, written evidence obtained directly is the most reliable.', 'Bằng chứng độc lập, bên ngoài, bằng văn bản và thu trực tiếp đáng tin cậy nhất.'],
+    ['To test the completeness of recorded sales, the auditor should trace from:', 'Để kiểm tra tính đầy đủ của doanh thu, kiểm toán viên nên lần từ:', ['Shipping documents to the sales ledger', 'The sales ledger to shipping documents', 'The sales ledger to the general ledger'], ['Chứng từ giao hàng đến sổ bán hàng', 'Sổ bán hàng đến chứng từ giao hàng', 'Sổ bán hàng đến sổ cái'], 'Start at the source document to find transactions that were never recorded.', 'Bắt đầu từ chứng từ gốc để tìm giao dịch chưa được ghi sổ.'],
+    ['In a group audit, responsibility for the group opinion rests with:', 'Trong kiểm toán tập đoàn, trách nhiệm về ý kiến thuộc về:', ['The group engagement partner', 'The component auditors', 'Group management'], ['Chủ phần hùn phụ trách kiểm toán tập đoàn', 'Kiểm toán viên đơn vị thành viên', 'Ban điều hành tập đoàn'], 'Using component auditors does not reduce the group auditor’s responsibility.', 'Việc dùng kiểm toán viên khác không làm giảm trách nhiệm của kiểm toán viên tập đoàn.']
+  ] },
+{ o: ['Completing the audit: subsequent events, going concern, written representations, evaluating misstatements, forming the opinion and reporting to users and those charged with governance.', 'Hoàn tất kiểm toán: sự kiện sau ngày báo cáo, hoạt động liên tục, giải trình bằng văn bản, đánh giá sai sót, hình thành ý kiến và báo cáo cho người sử dụng và Ban quản trị.'],
+  c: [
+    ['Unmodified opinion', 'Ý kiến chấp nhận toàn phần', 'The financial report is prepared, in all material respects, in accordance with the framework.', 'BCTC được lập, trên mọi khía cạnh trọng yếu, phù hợp khuôn khổ áp dụng.'],
+    ['Qualified opinion', 'Ý kiến ngoại trừ', 'Used when a matter is material but not pervasive.', 'Dùng khi vấn đề trọng yếu nhưng không lan toả.'],
+    ['Adverse opinion', 'Ý kiến trái ngược', 'Misstatements are both material and pervasive.', 'Sai sót vừa trọng yếu vừa lan toả.'],
+    ['Disclaimer of opinion', 'Từ chối đưa ra ý kiến', 'Evidence cannot be obtained and the possible effects are material and pervasive.', 'Không thu thập được bằng chứng và ảnh hưởng có thể trọng yếu và lan toả.'],
+    ['Key audit matters', 'Vấn đề kiểm toán trọng yếu (KAM)', 'Matters of most significance in the audit, communicated in the report for listed entities.', 'Những vấn đề quan trọng nhất của cuộc kiểm toán, nêu trong báo cáo đối với công ty niêm yết.'],
+    ['Emphasis of Matter', 'Đoạn nhấn mạnh', 'Draws attention to a properly disclosed matter fundamental to users’ understanding; the opinion is not modified.', 'Lưu ý vấn đề đã trình bày đúng và quan trọng để hiểu BCTC; ý kiến không bị sửa đổi.']
+  ],
+  q: [
+    ['Inventory is materially overstated, but the effect is not pervasive. The opinion is:', 'Hàng tồn kho bị khai khống trọng yếu nhưng không lan toả. Ý kiến là:', ['Qualified', 'Adverse', 'Disclaimer'], ['Ngoại trừ', 'Trái ngược', 'Từ chối'], 'Material but not pervasive leads to a qualified opinion.', 'Trọng yếu nhưng không lan toả dẫn đến ý kiến ngoại trừ.'],
+    ['A major fire after year-end, before the report is signed, destroys a factory. It is usually:', 'Sau ngày kết thúc năm và trước khi ký báo cáo, hoả hoạn lớn phá huỷ nhà máy. Đây thường là:', ['A non-adjusting event to be disclosed', 'An adjusting event', 'Ignored'], ['Sự kiện không điều chỉnh, cần thuyết minh', 'Sự kiện điều chỉnh', 'Bỏ qua'], 'The condition did not exist at the reporting date.', 'Điều kiện đó chưa tồn tại tại ngày báo cáo.'],
+    ['Written representations from management are:', 'Giải trình bằng văn bản của Ban Giám đốc:', ['Necessary evidence but not sufficient on their own', 'A substitute for other procedures', 'Optional in every audit'], ['Là bằng chứng cần thiết nhưng tự nó chưa đủ', 'Thay thế được các thủ tục khác', 'Không bắt buộc'], 'They support, but do not replace, other evidence.', 'Chúng hỗ trợ chứ không thay thế bằng chứng khác.']
+  ] },
+{ o: ['Engagements beyond the historical financial report audit: reviews, assurance on controls, sustainability and compliance, prospective information, agreed-upon procedures and compilations.', 'Các dịch vụ ngoài kiểm toán BCTC quá khứ: soát xét, đảm bảo về kiểm soát, phát triển bền vững và tuân thủ, thông tin tương lai, thủ tục thoả thuận trước và tổng hợp thông tin.'],
+  c: [
+    ['Review engagement', 'Soát xét', 'Limited assurance, mainly through enquiry and analytical procedures.', 'Đảm bảo có giới hạn, chủ yếu qua phỏng vấn và thủ tục phân tích.'],
+    ['Agreed-upon procedures', 'Thủ tục thoả thuận trước', 'Factual findings are reported; no assurance conclusion is given.', 'Báo cáo các phát hiện thực tế; không đưa ra kết luận đảm bảo.'],
+    ['Compilation', 'Tổng hợp thông tin tài chính', 'The accountant helps prepare information and gives no assurance.', 'Kế toán viên hỗ trợ lập thông tin, không đưa ra đảm bảo.'],
+    ['Performance audit', 'Kiểm toán hoạt động', 'Examines economy, efficiency and effectiveness of activities.', 'Xem xét tính kinh tế, hiệu quả và hữu hiệu của hoạt động.'],
+    ['Prospective financial information', 'Thông tin tài chính tương lai', 'Forecasts and projections based on assumptions about the future.', 'Dự báo, dự phóng dựa trên giả định về tương lai.'],
+    ['Comprehensive audit', 'Kiểm toán toàn diện', 'Combines financial, compliance and performance auditing, common in the public sector.', 'Kết hợp kiểm toán tài chính, tuân thủ và hoạt động, phổ biến ở khu vực công.']
+  ],
+  q: [
+    ['Which service provides no assurance?', 'Dịch vụ nào không đưa ra đảm bảo?', ['Agreed-upon procedures', 'Review', 'Audit'], ['Thủ tục thoả thuận trước', 'Soát xét', 'Kiểm toán'], 'Only factual findings are reported; users draw their own conclusions.', 'Chỉ báo cáo phát hiện thực tế; người dùng tự kết luận.'],
+    ['The main procedures in a review are:', 'Thủ tục chính trong soát xét là:', ['Enquiry and analytical procedures', 'Confirmations and physical counts', 'Extensive tests of controls'], ['Phỏng vấn và thủ tục phân tích', 'Xác nhận và kiểm kê', 'Thử nghiệm kiểm soát mở rộng'], 'A review is narrower than an audit.', 'Soát xét có phạm vi hẹp hơn kiểm toán.'],
+    ['The “3 Es” of a performance audit are:', '“3 E” của kiểm toán hoạt động là:', ['Economy, efficiency, effectiveness', 'Ethics, equity, evidence', 'Earnings, equity, expenses'], ['Kinh tế, hiệu quả, hữu hiệu', 'Đạo đức, công bằng, bằng chứng', 'Lợi nhuận, vốn, chi phí'], 'They measure how well resources achieve objectives.', 'Chúng đo việc dùng nguồn lực để đạt mục tiêu.']
+  ] }
+];
